@@ -1,0 +1,1 @@
+![Remembernote Database Schema](https://imgur.com/dqh8pKm)
