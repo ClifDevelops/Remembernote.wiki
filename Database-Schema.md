@@ -1,1 +1,1 @@
-![Remembernote Database Schema](https://imgur.com/dqh8pKm)
+![Remembernote Database Schema](https://i.imgur.com/dqh8pKm.png)
