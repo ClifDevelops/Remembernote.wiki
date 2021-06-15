@@ -4,12 +4,14 @@
 	- Permissions
 	- Demo Login
 - Memories
-	- User can create a memory with text and photos
-	- Memory can be tagged with a date, location, people involved, and custom tags
-	- Memory can be edited/deleted
-	- Memory can be made public or private
+	- User can create a memory with text and photos.
+	- Memory can be tagged with a date, location, people involved, and custom tags.
+	- Memory can be edited/deleted.
+	- Memory can be made public or private.
+
+### To-dos
 - Search
-	- A search bar will be implemented that will leverage the various tags
+	- A search bar will be implemented that will leverage the various tags.
 - Suggestions
 	- A "smart" memory advisor can be asked for an idea of a memory to recollect. 
 		- Example: If user has no memories recollected from a particular year, the advisor might suggest recollecting a memory from that year.
